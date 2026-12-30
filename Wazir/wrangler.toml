@@ -1,0 +1,16 @@
+name = "wazir-centre"
+main = "worker.js"
+compatibility_date = "2026-04-01"
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*","/media/*"]
+[[d1_databases]]
+binding = "DB"
+database_name = "wazir"
+database_id = "00000000-0000-0000-0000-000000000000"
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "wazir-files"
+[triggers]
+crons = ["30 20 * * *"]

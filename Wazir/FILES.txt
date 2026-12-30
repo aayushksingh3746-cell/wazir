@@ -1,0 +1,49 @@
+Wazir Cyber Cafe & Computer Classes
+
+README.md                 Setup and deployment
+OWNER-GUIDE.md            Daily operation and recovery
+TESTS.md                  Verification and limits
+CREDITS.md                Image origins and dependencies
+QR-LICENSE.txt            QR library licence
+package.json              npm scripts and Wrangler
+package-lock.json         Dependency versions
+.gitignore                Local secrets and data exclusions
+worker.js                 Workers API, sessions and backups
+schema.sql                D1 initialisation
+restore.mjs               Recovery from a private snapshot
+wrangler.toml             D1, R2, assets and timer bindings
+FILES.txt                 This index
+
+The HTML pages share site.css and app.js. model.js defines initial content and form fields. language.js supplies translation text. qr.js generates verification codes. _headers defines browser security policy.
+
+public/404.html
+public/_headers
+public/about.html
+public/admin.html
+public/app.js
+public/contact.html
+public/course.html
+public/courses.html
+public/disclaimer.html
+public/faq.html
+public/forms.html
+public/gallery.html
+public/img/class.jpg
+public/img/desk.jpg
+public/img/forms.jpg
+public/img/founder.webp
+public/img/hero.jpg
+public/img/logo.png
+public/index.html
+public/language.js
+public/model.js
+public/privacy.html
+public/qr.js
+public/register.html
+public/service.html
+public/services.html
+public/site.css
+public/student.html
+public/terms.html
+public/track.html
+public/verify.html
